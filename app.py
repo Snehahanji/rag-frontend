@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://rag-backend-2-lva0.onrender.com"
 
 st.set_page_config(
     page_title="RAG PDF Chatbot",
@@ -42,3 +42,4 @@ if st.button("Send") and query:
 
     st.markdown("### 🤖 Answer")
     st.write(res.json()["answer"])
+
